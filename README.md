@@ -143,8 +143,19 @@ Skill 是带工作流、参考文档和可执行资产的结构化能力包：`S
 
 ## 📄 许可证
 
-- 本仓库自研文档与配置采用 **MIT License**
-- `video/rk-video` 的代码与素材遵循 **Apache-2.0 License**（见 [video/rk-video/LICENSE](video/rk-video/LICENSE)），其中包含的第三方音频授权见其 `assets/audio/ATTRIBUTION.md`
+本仓库按内容来源采用双许可证，各自提供完整官方许可文本：
+
+| 范围 | 许可证 | 许可文本 |
+|------|--------|----------|
+| 仓库结构与自研文档（根目录 README、索引等） | [MIT License](LICENSE) | [LICENSE](LICENSE) |
+| `video/rk-video/` 技能代码、配方卡与素材 | Apache License 2.0 | [video/rk-video/LICENSE](video/rk-video/LICENSE) |
+
+补充说明：
+
+- `rk-video` 内置 BGM 为第三方音频，其授权条款见
+  [video/rk-video/assets/audio/ATTRIBUTION.md](video/rk-video/assets/audio/ATTRIBUTION.md)
+- 衍生使用 `rk-video` 时，请遵循 Apache-2.0 的条款保留许可与版权声明（NOTICE 要求见
+  [Apache License 2.0 原文](https://www.apache.org/licenses/LICENSE-2.0) 第 4 条）
 
 ---
 
