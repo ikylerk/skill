@@ -3,10 +3,6 @@
 电影感产品视频制作技能：用真实页面截图、124 张镜头配方卡、Ink Press 宣传片模板、
 卡点同步与声音设计，把前端项目或网页制作成 Remotion 产品宣传片。
 
-> **出处说明**：本技能蒸馏自 [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft)
-> （Apache-2.0 License，见 [LICENSE](LICENSE)），保留全部功能资产，
-> 移除了原作者推广内容、宣传/赞助素材、多语言 README 与 CI/SEO 配置。感谢原作者的开源贡献。
-
 ## 三种完整宣传片模式
 
 1. **直接使用模板**：读 `template/TEMPLATE.md`，按镜头结构替换目标产品的截图、文案和品牌信息。
