@@ -14,85 +14,85 @@
   <tr>
     <td width="50%">
       <a href="samples/01-opening-fracture.mp4">
-        <img alt="开场·瓦片碎片聚合" src="samples/posters/01-opening-fracture.jpg">
+        <img alt="开场·瓦片碎片聚合" src="01-opening-fracture.jpg">
       </a>
-      <p align="center"><b>开场 · 碎片聚合</b><br>瓦片从 3D 碎片态波纹聚合成整面海报，亮字后碎片旋转飞出</p>
+      <p align="center"><b>开场 · 碎片聚合</b><br>瓦片从 3D 碎片态波纹聚合成整面海报，亮字后碎片旋转飞出 · <a href="prompts/01-opening-fracture.md">📝 提示词模板</a></p>
     </td>
     <td width="50%">
       <a href="samples/02-opening-spotlight-hero-card.mp4">
-        <img alt="开场·聚光主角卡" src="samples/posters/02-opening-spotlight-hero-card.jpg">
+        <img alt="开场·聚光主角卡" src="02-opening-spotlight-hero-card.jpg">
       </a>
-      <p align="center"><b>开场 · 聚光主角卡</b><br>剧场聚光扫过页面锁定一张卡，推进悬浮、轮廓光束</p>
+      <p align="center"><b>开场 · 聚光主角卡</b><br>剧场聚光扫过页面锁定一张卡，推进悬浮、轮廓光束 · <a href="prompts/02-opening-spotlight-hero-card.md">📝 提示词模板</a></p>
     </td>
   </tr>
   <tr>
     <td>
       <a href="samples/03-camera-bullet-time-freeze-orbit.mp4">
-        <img alt="运镜·子弹时间" src="samples/posters/03-camera-bullet-time-freeze-orbit.jpg">
+        <img alt="运镜·子弹时间" src="03-camera-bullet-time-freeze-orbit.jpg">
       </a>
-      <p align="center"><b>运镜 · 子弹时间</b><br>bullet-time 冻结环绕，相机替观众「感受」而非「看」</p>
+      <p align="center"><b>运镜 · 子弹时间</b><br>bullet-time 冻结环绕，相机替观众「感受」而非「看」 · <a href="prompts/03-camera-bullet-time-freeze-orbit.md">📝 提示词模板</a></p>
     </td>
     <td>
       <a href="samples/04-transition-mosaic-reframe.mp4">
-        <img alt="转场·马赛克重构" src="samples/posters/04-transition-mosaic-reframe.jpg">
+        <img alt="转场·马赛克重构" src="04-transition-mosaic-reframe.jpg">
       </a>
-      <p align="center"><b>转场 · 马赛克重构</b><br>12 张瓦片在网格、mosaic、对角瀑布三种排版间连续变形</p>
+      <p align="center"><b>转场 · 马赛克重构</b><br>12 张瓦片在网格、mosaic、对角瀑布三种排版间连续变形 · <a href="prompts/04-transition-mosaic-reframe.md">📝 提示词模板</a></p>
     </td>
   </tr>
   <tr>
     <td>
       <a href="samples/05-typography-letter-drop-physics.mp4">
-        <img alt="字版·重力落字" src="samples/posters/05-typography-letter-drop-physics.jpg">
+        <img alt="字版·重力落字" src="05-typography-letter-drop-physics.jpg">
       </a>
-      <p align="center"><b>字版 · 重力落字</b><br>字符砸落、弹跳、歪斜站定，最后一拍集体立正归位</p>
+      <p align="center"><b>字版 · 重力落字</b><br>字符砸落、弹跳、歪斜站定，最后一拍集体立正归位 · <a href="prompts/05-typography-letter-drop-physics.md">📝 提示词模板</a></p>
     </td>
     <td>
       <a href="samples/06-rhythm-comic-panel-split.mp4">
-        <img alt="节奏·漫画分格" src="samples/posters/06-rhythm-comic-panel-split.jpg">
+        <img alt="节奏·漫画分格" src="06-rhythm-comic-panel-split.jpg">
       </a>
-      <p align="center"><b>节奏 · 漫画分格</b><br>斜格劈出同一主体的三个机位，三格定格后末格吃屏成海报</p>
+      <p align="center"><b>节奏 · 漫画分格</b><br>斜格劈出同一主体的三个机位，三格定格后末格吃屏成海报 · <a href="prompts/06-rhythm-comic-panel-split.md">📝 提示词模板</a></p>
     </td>
   </tr>
   <tr>
     <td>
       <a href="samples/07-data-unit-dot-swarm-regroup.mp4">
-        <img alt="数据·点群重组" src="samples/posters/07-data-unit-dot-swarm-regroup.jpg">
+        <img alt="数据·点群重组" src="07-data-unit-dot-swarm-regroup.jpg">
       </a>
-      <p align="center"><b>数据可视化 · 点群重组</b><br>点群三幕迁徙聚成数字——活体图表</p>
+      <p align="center"><b>数据可视化 · 点群重组</b><br>点群三幕迁徙聚成数字——活体图表 · <a href="prompts/07-data-unit-dot-swarm-regroup.md">📝 提示词模板</a></p>
     </td>
     <td>
       <a href="samples/08-interaction-palette-theme-ripple.mp4">
-        <img alt="交互·涟漪换肤" src="samples/posters/08-interaction-palette-theme-ripple.jpg">
+        <img alt="交互·涟漪换肤" src="08-interaction-palette-theme-ripple.jpg">
       </a>
-      <p align="center"><b>交互反馈 · 涟漪换肤</b><br>⌘K 面板收缩成点，涟漪从点荡开、扫过处就地换肤</p>
+      <p align="center"><b>交互反馈 · 涟漪换肤</b><br>⌘K 面板收缩成点，涟漪从点荡开、扫过处就地换肤 · <a href="prompts/08-interaction-palette-theme-ripple.md">📝 提示词模板</a></p>
     </td>
   </tr>
   <tr>
     <td>
       <a href="samples/09-effects-hit-counter.mp4">
-        <img alt="冲击·连击计数" src="samples/posters/09-effects-hit-counter.jpg">
+        <img alt="冲击·连击计数" src="09-effects-hit-counter.jpg">
       </a>
-      <p align="center"><b>冲击光效 · 连击计数</b><br>顿帧 + 伤害数字 + combo 跳字的游戏式命中反馈</p>
+      <p align="center"><b>冲击光效 · 连击计数</b><br>顿帧 + 伤害数字 + combo 跳字的游戏式命中反馈 · <a href="prompts/09-effects-hit-counter.md">📝 提示词模板</a></p>
     </td>
     <td>
       <a href="samples/10-ui-entrance-deck-deal-flyin.mp4">
-        <img alt="UI 入场·发牌飞入" src="samples/posters/10-ui-entrance-deck-deal-flyin.jpg">
+        <img alt="UI 入场·发牌飞入" src="10-ui-entrance-deck-deal-flyin.jpg">
       </a>
-      <p align="center"><b>UI 入场 · 发牌飞入</b><br>牌堆特写开局，一摞卡发牌式甩进网格，相机升起俯瞰定格</p>
+      <p align="center"><b>UI 入场 · 发牌飞入</b><br>牌堆特写开局，一摞卡发牌式甩进网格，相机升起俯瞰定格 · <a href="prompts/10-ui-entrance-deck-deal-flyin.md">📝 提示词模板</a></p>
     </td>
   </tr>
   <tr>
     <td>
       <a href="samples/11-ui-entrance-bento-light-up.mp4">
-        <img alt="UI 入场·Bento 点亮" src="samples/posters/11-ui-entrance-bento-light-up.jpg">
+        <img alt="UI 入场·Bento 点亮" src="11-ui-entrance-bento-light-up.jpg">
       </a>
-      <p align="center"><b>UI 入场 · Bento 点亮</b><br>整墙卡片逐格点亮，原位显形不位移</p>
+      <p align="center"><b>UI 入场 · Bento 点亮</b><br>整墙卡片逐格点亮，原位显形不位移 · <a href="prompts/11-ui-entrance-bento-light-up.md">📝 提示词模板</a></p>
     </td>
     <td>
       <a href="samples/12-outro-neon-triple-marquee.mp4">
-        <img alt="收尾·霓虹跑马灯" src="samples/posters/12-outro-neon-triple-marquee.jpg">
+        <img alt="收尾·霓虹跑马灯" src="12-outro-neon-triple-marquee.jpg">
       </a>
-      <p align="center"><b>收尾 · 霓虹跑马灯</b><br>三行对向霓虹灯管巨字无限横滚，结尾逐行断电</p>
+      <p align="center"><b>收尾 · 霓虹跑马灯</b><br>三行对向霓虹灯管巨字无限横滚，结尾逐行断电 · <a href="prompts/12-outro-neon-triple-marquee.md">📝 提示词模板</a></p>
     </td>
   </tr>
 </table>
@@ -117,6 +117,7 @@
 | `references/` | 方法论：流水线、审美准则、卡点同步、声音设计、125 张镜头配方卡 |
 | `demos/` | 每张镜头卡的自包含 Remotion demo 源码 |
 | `samples/` | 12 支 5 秒风格样片（mp4 + 封面图），即上方的展示网格 |
+| `prompts/` | 每支样片风格的快捷提示词模板（复制填空即可下单制作） |
 | `template/` | 已验收的完整宣传片可渲染工程（Ink Press） |
 | `assets/lib/` | 可复用组件：PageCam、ClipCard、DigitRoll 等 |
 | `assets/scripts/` | 页面截图、Freesound SFX 选材等脚本 |
