@@ -1,0 +1,65 @@
+{
+  "voiceProfile": "Custom-Cinema-Voice",
+  "version": "v3.0",
+  "status": "template",
+  "refWav": "voice_ref.wav",
+  "sampleRate": 24000,
+  "channels": 1,
+  "durationSec": 20.0,
+  "refText": "<Replace with exact verbatim transcript of your 15-25s clean reference WAV (used in Chinese ICL mode only; ignored in English pure x-vector mode)>",
+  "origStemWav": "",
+  "runtimeBase": "",
+  "envOverrides": {
+    "CINEMA_VOICE_RUNTIME": "Path to local MLX Qwen3-TTS voice-runtime directory containing models/Qwen3-TTS-12Hz-1.7B-Base-8bit",
+    "CINEMA_VOICE_REF_WAV": "Absolute path to your 24kHz mono reference WAV",
+    "CINEMA_VOICE_REF_TEXT": "Verbatim transcript of the reference WAV (Chinese ICL mode)",
+    "CINEMA_ORIG_STEM_WAV": "Optional unstretched raw vocal stem WAV for dual ECAPA-TDNN speaker-sim gating in English mode"
+  },
+  "recommendedGeneration": {
+    "model": "Qwen3-TTS-12Hz-1.7B-Base-8bit",
+    "langCode": "chinese",
+    "mode": "ICL + previous-sentence continuation",
+    "speed": 1.0,
+    "personas": {
+      "silky_exec": { "temperature": 0.50, "topP": 0.82, "repetitionPenalty": 1.05, "targetRate": 4.30, "maxBurst": 5.55 },
+      "natural_conv": { "temperature": 0.64, "topP": 0.88, "repetitionPenalty": 1.05, "targetRate": 5.15, "maxBurst": 6.15 },
+      "epic_doc": { "temperature": 0.45, "topP": 0.80, "repetitionPenalty": 1.06, "targetRate": 4.05, "maxBurst": 5.35 }
+    },
+    "antiHighPitchTrick": "Prepend previous segment final clause (16-28 chars) + strict backward <=-42dB silent-onset trim",
+    "stabilitySelection": "Best of up to 3 seeds scored by pace smoothness, 2s burst ceiling, and offline Whisper text fidelity"
+  },
+  "englishCrossLingualGeneration": {
+    "model": "Qwen3-TTS-12Hz-1.7B-Base-8bit",
+    "langCode": "english",
+    "mode": "pure x-vector speaker-lock (ref_text=None)",
+    "whyNotICL": "Passing Chinese ref_text alongside lang_code='english' breaks speaker identity at the Chinese->English token boundary, drifting toward generic English narrators. Pure x-vector (ref_text=None) extracts only the speaker embedding with zero token conflict.",
+    "speed": 1.0,
+    "temperature": 0.35,
+    "topP": 0.80,
+    "repetitionPenalty": 1.08,
+    "dynamicMaxTokens": "int(min(360, max(130, english_syllables * 5.0))) — prevents EOS runaway loops",
+    "speakerLockGate": "Best of up to 4 seeds scored by ECAPA-TDNN cosine similarity vs ref WAV (and optional origStemWav) + offline Whisper fidelity",
+    "subtitleAlignment": "Offline faster_whisper English word-timestamps sliced into single-line editorial cues (<= 74 chars)"
+  },
+  "silkyStudioMastering": {
+    "highpassHz": 62,
+    "warmChestBody": "155 Hz, Q=0.85, +1.6 dB",
+    "cleanBoxiness": "420 Hz, Q=1.2, -0.8 dB",
+    "tameHardLectureBite": "2350 Hz, Q=1.1, -2.0 dB",
+    "smoothUpperMid": "4800 Hz, Q=1.2, -0.8 dB",
+    "deesser": "i=0.25:m=0.5:f=0.5:s=o",
+    "airSheen": "8500 Hz, +0.6 dB",
+    "optoCompressor": "threshold=-22dB, ratio=1.9, attack=18ms, release=185ms, knee=8dB, makeup=1.4dB",
+    "loudnorm": "I=-16.5 LUFS, TP=-2.0 dBFS, LRA=8",
+    "edgeFadesMs": { "in": 25, "out": 65 }
+  },
+  "recommendedTimelineMix": {
+    "intraActGapFrames": 16,
+    "interActGapFrames": 24,
+    "jCutLeadFrames": 6,
+    "crossDissolveOverlapFrames": 10,
+    "bgmDuckFloor": 0.72,
+    "bgmMergeGapFrames": 28,
+    "bgmMovementCrossfadeFrames": 52
+  }
+}

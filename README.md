@@ -5,7 +5,7 @@
 **面向 AI Agent 的生产级技能仓库 —— 从一句话需求到可交付成片**
 
 [![Platform](https://img.shields.io/badge/platform-WorkBuddy-4f46e5?logo=openai&logoColor=white)](https://www.workbuddy.cn)
-[![Skills](https://img.shields.io/badge/skills-1-brightgreen)](#-技能目录)
+[![Skills](https://img.shields.io/badge/skills-2-brightgreen)](#-技能目录)
 [![License](https://img.shields.io/badge/license-MIT%20·%20Apache--2.0-lightgrey)](#-许可证)
 [![Status](https://img.shields.io/badge/status-actively%20maintained-success)](#-路线图)
 [![PRs](https://img.shields.io/badge/PRs-welcome-ff6f00)](#-贡献规范)
@@ -20,12 +20,15 @@
 
 **RK Skill Hub** 是一个长期维护的个人 AI Agent 技能仓库。这里存放的每一个技能（Skill）都遵循统一规范：自包含、可安装、带真实样片与提示词模板，装进 Agent 即可从一句话需求直接产出交付物。
 
-当前首发技能 **rk-video** 聚焦「产品宣传片 / 观点短片」的工业化生产：125 张镜头配方卡 × Remotion 渲染工程 × 音乐卡点方法论，支持从完整宣传片到单镜头动效的全粒度创作。
+当前 `video/` 分类提供两套**职责互补、零重叠**的工业化视频生产技能：
+
+- **`rk-video`**（v1.0）：聚焦「**Web/桌面产品宣传片 & 单镜头动效**」——真实页面 2x/4x 截图 × 125 张镜头配方卡 × Ink Press 模板 × 30fps 音乐卡点 × Freesound 音效选材与后期工作台。
+- **`cinema-broll-longform`**（v2.0）：聚焦「**16:9 电影感实拍长片 & 3:4 / 9:16 竖版观点短片 / 教学笔记**」——4 套严格四色 LUT 美学 × 跨工作区素材防撞库 × 复用式思维画布原语 × V3.0 双语/跨语言配音字级对齐 × EBU R128 同 MD5 双母版交付。
 
 ## ✨ 特性
 
 - **🎯 方法论驱动** — 每个镜头效果都有配方卡（适用场景 / 强度阶梯 / 已知坑），不是玄学调参
-- **🎬 真实可渲染** — 内置 Remotion 工程，`npx remotion render` 一条命令出片，30fps / 1080p
+- **🎬 真实可渲染** — 内置 Remotion 工程，`npx remotion render` 一条命令出片（产品宣传片 30fps / 电影长片与竖版短片 24fps）
 - **📝 提示词模板** — 每种风格配「填空即用」的提示词模板，复制 → 替换占位符 → 下单制作
 - **🖼 样片验证** — 每个技能附带真实渲染的样片，效果先看后用
 - **📦 自包含分发** — 整目录复制即安装，无隐藏依赖
@@ -34,7 +37,16 @@
 
 | 分类 | 技能 | 版本 | 简介 | 文档 |
 |------|------|:----:|------|------|
-| `video/` | **rk-video** | v1.0 | 电影感产品视频制作：Remotion + 真实页面截图 + 125 张镜头配方卡 + Ink Press 模板 + 音乐卡点 + 声音设计。支持完整宣传片（模板 / 自主 / 共创）、单镜头动效、剪映工程导出 | [README](video/rk-video/README.md) · [SKILL](video/rk-video/SKILL.md) |
+| `video/` | **rk-video** | v1.0 | 电影感产品宣传片与单镜头动效：Remotion（30fps）+ 真实页面截图 + 125 张镜头配方卡 + Ink Press 模板 + 音乐卡点 + Freesound 音效选材 + 动效工作台 / 剪映导出 | [README](video/rk-video/README.md) · [SKILL](video/rk-video/SKILL.md) |
+| `video/` | **cinema-broll-longform** | v2.0 | 电影感实拍长片 & 竖版观点短片 / 教学笔记制片厂：Remotion（24fps · 16:9 / 3:4 / 9:16）+ 4 色 LUT 实拍 B-roll / AI Hero Shot + 跨工作区防撞库 + 复用思维画布原语 + V3.0 配音字级对齐 + EBU R128 同 MD5 双母版 | [README](video/cinema-broll-longform/README.md) · [SKILL](video/cinema-broll-longform/SKILL.md) |
+
+### 视频双技能分工速查（零重叠边界）
+
+| 需求场景 | 选用技能 | 核心差异与协作方式 |
+|---|---|---|
+| Web / 桌面产品宣传片、真实网页录屏/截图演示、复刻 Ink Press | **`rk-video`** | 30fps · 16:9 · `PageCam` + 125 张镜头配方卡 + 强鼓点卡点 |
+| 单个动效镜头、给已有视频找/换/对齐 Freesound SFX | **`rk-video`** | 直接抽卡或运行 `sfx-source.py` + `sound-design.md §4.6` 双偏移对齐 |
+| 16:9 深度纪录片长片、3:4 / 9:16 竖版观点短片（Dan Koe / Kinfolk）、3:4 教学笔记 | **`cinema-broll-longform`** | 24fps · 实拍 B-roll 4 色 LUT + `MotionPrimitives.tsx` + V3.0 口播字级对齐 + 单渲染两遍 EBU R128 双母版；按需复用 `rk-video` 的 SFX 选材、独立终检清单与工作台/剪映导出 |
 
 **rk-video 亮点速览：**
 
@@ -54,8 +66,9 @@
 # 克隆仓库
 git clone https://github.com/ikylerk/skill.git
 
-# 把技能整体复制到 WorkBuddy 技能目录
-cp -R skill/video/rk-video ~/.workbuddy/skills/rk-video
+# 按需复制单个或全部视频技能到 Agent 技能目录（如 ~/.agents/skills 或 ~/.workbuddy/skills）
+cp -R skill/video/rk-video ~/.agents/skills/rk-video
+cp -R skill/video/cinema-broll-longform ~/.agents/skills/cinema-broll-longform
 ```
 
 ### 使用技能
@@ -63,11 +76,18 @@ cp -R skill/video/rk-video ~/.workbuddy/skills/rk-video
 装好后对 Agent 说一句话即可，例如：
 
 ```text
+# 产品宣传片 / 单镜头动效（自动命中 rk-video）
 用 rk-video 的 fracture 碎片聚合镜头，给「我的产品」做一段 5 秒开场，
 聚合主画面用首页截图 home.png，规格 16:9 1080p。
 ```
 
-更多现成提示词见 [prompts/ 目录](video/rk-video/prompts/)（复制 → 替换【】占位符 → 发送）。
+```text
+# 竖版观点短片 / 实拍长片（自动命中 cinema-broll-longform）
+用 cinema-broll-longform 的 sunlit-kinfolk 风格，做一支 3:4（1080×1440）的 4 分钟观点短片，
+75% 实拍 B-roll + 3 个复用思维画布 + 1 处 THE STOP 静默反转，输出同 MD5 双母版。
+```
+
+更多现成提示词见 [rk-video prompts/](video/rk-video/prompts/) 与 [cinema-broll-longform prompts/](video/cinema-broll-longform/prompts/)（复制 → 替换【】占位符 → 发送）。
 
 ### 本地渲染样片
 
@@ -81,18 +101,27 @@ npx remotion render src/render-root.tsx Fracture out/fracture.mp4
 
 ```
 skill/
-├── README.md                ← 本文件：总索引、使用说明、入库规范
+├── README.md                        ← 本文件：总索引、分工速查、使用说明、入库规范
+├── LICENSE                          ← 仓库结构与自研技能 MIT 许可证
 └── video/
-    └── rk-video/            ← 电影感产品视频制作技能
-        ├── SKILL.md         ← 技能入口：触发条件、核心理念、工作流
-        ├── README.md        ← 技能主页：样片展示网格 + 能力说明
-        ├── samples/         ← 12 支 5 秒风格样片（mp4 + 封面图）
-        ├── prompts/         ← 12 份风格提示词模板
-        ├── references/      ← 方法论：流水线 / 审美准则 / 卡点 / 声音设计 / 配方卡
-        ├── demos/           ← 每张镜头卡的自包含 Remotion 源码
-        ├── template/        ← 完整宣传片可渲染工程（Ink Press）
-        ├── assets/          ← 可复用组件 / 脚本 / BGM
-        └── ...              ← workbench / gallery / 剪映导出 / 发布脚本
+    ├── rk-video/                    ← 产品宣传片 & 单镜头动效 & 音效工具链（30fps）
+    │   ├── SKILL.md                 ← 技能入口：触发边界、核心理念、工作流
+    │   ├── README.md                ← 技能主页：12 支样片展示网格 + 能力说明
+    │   ├── samples/                 ← 12 支 5 秒风格样片（mp4 + 封面图）
+    │   ├── prompts/                 ← 12 份风格提示词模板
+    │   ├── references/              ← 方法论：流水线 / 审美准则 / 卡点 / 声音设计 / 配方卡
+    │   ├── demos/                   ← 每张镜头卡的自包含 Remotion 源码
+    │   ├── template/                ← 完整宣传片可渲染工程（Ink Press）
+    │   ├── assets/                  ← 可复用组件 / Freesound 选材脚本 / BGM
+    │   └── ...                      ← workbench / gallery / 剪映导出 / 发布脚本
+    └── cinema-broll-longform/       ← 电影感实拍长片 & 竖版观点短片 / 教学笔记（24fps）
+        ├── SKILL.md                 ← 技能入口：与 rk-video 边界、5 项参数、7 步流水线
+        ├── README.md                ← 技能主页：4 套配色、核心能力、快速开始
+        ├── prompts/                 ← 3 份即用提示词模板（3:4 观点 / 16:9 长片 / 3:4 教学）
+        ├── references/              ← 叙事分层、移动端可读性与 V3.0 配音混音手册
+        ├── resources/               ← CinemaEngine.tsx + MotionPrimitives.tsx
+        ├── scripts/                 ← cinema_pipeline.py + kyle_voice_pipeline.py（已脱敏）
+        └── assets/                  ← voice_profile.example.json（个人音频已 .gitignore）
 ```
 
 ## 📐 技能规范
@@ -115,8 +144,8 @@ skill/
 
 ## 🗺 路线图
 
-- [x] `video/rk-video` v1.0 — 样片验证 + 提示词模板体系
-- [ ] `rk-video` 竖版（3:4）观点短片模板沉淀
+- [x] `video/rk-video` v1.0 — 产品宣传片样片验证 + 125 张配方卡 + 提示词模板体系
+- [x] `video/cinema-broll-longform` v2.0 — 16:9 电影感实拍长片 & 3:4 / 9:16 竖版观点短片 / 教学笔记制片厂（与 `rk-video` 完成边界解耦）
 - [ ] `office/` 分类 — 文档与表格类技能
 - [ ] `dev/` 分类 — 研发效率类技能
 - [ ] 技能安装脚本（一键安装全部 / 按分类安装）
@@ -147,7 +176,7 @@ Skill 是带工作流、参考文档和可执行资产的结构化能力包：`S
 
 | 范围 | 许可证 | 许可文本 |
 |------|--------|----------|
-| 仓库结构与自研文档（根目录 README、索引等） | [MIT License](LICENSE) | [LICENSE](LICENSE) |
+| 仓库结构、自研文档与 `video/cinema-broll-longform/` 自研技能 | [MIT License](LICENSE) | [LICENSE](LICENSE) |
 | `video/rk-video/` 技能代码、配方卡与素材 | Apache License 2.0 | [video/rk-video/LICENSE](video/rk-video/LICENSE) |
 
 补充说明：

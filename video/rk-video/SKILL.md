@@ -1,6 +1,6 @@
 ---
 name: rk-video
-description: Create cinematic product videos from frontend projects or webpages with Remotion, real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects in an existing product video or shot, including candidate-only SFX searches. 用真实页面、镜头卡与 Ink Press 模板制作产品宣传片；用户要求用 rk-video 做视频、复刻模板、制作单镜头，或给已完成的产品片/镜头找音效候选、加音效、换音效、对齐声音时使用。
+description: Create cinematic product videos from frontend projects or webpages with Remotion (30fps), real page captures, shot cards, the Ink Press template, beat sync and sound design. Use for full product promos, reproducing Ink Press, single shot-card effects, or finding, adding, replacing and aligning sound effects in an existing product video or shot, including candidate-only SFX searches. Do not use as the primary workflow for 16:9 B-roll documentaries or 3:4 / 9:16 vertical voiceover essays (use sibling skill `cinema-broll-longform` instead). 用真实页面、镜头卡与 Ink Press 模板制作产品宣传片；用户要求用 rk-video 做产品宣传片、复刻模板、制作单镜头，或给已完成视频/镜头找音效候选、加音效、换音效、对齐声音时使用；若制作实拍 B-roll + 口播配音的 16:9 纪录片长片或 3:4 / 9:16 竖版观点短片/教学笔记，请交由兄弟技能 `cinema-broll-longform`。
 agent_created: true
 ---
 
@@ -12,6 +12,10 @@ agent_created: true
 也可以单独抽卡做任意视频里的单个镜头。
 
 ## 调用时先判断任务范围
+
+**先区分与兄弟技能 `cinema-broll-longform`（`video/cinema-broll-longform/`）的边界**：
+- 如果需求是**实拍 B-roll + AI Hero Shot + 口播配音的 16:9 长片或 3:4 / 9:16 竖版观点短片 / 教学笔记**（24fps、四色 LUT 调色、思维画布原语、字级对齐字幕、EBU R128 同 MD5 双母版），主工作流走 **`cinema-broll-longform`**，本技能仅按需提供 Freesound SFX 选材（`sfx-source.py`）、单镜头动效卡（`demos/`）、独立终检清单（`final-review.md`）与后期工作台 / 剪映导出。
+- 如果需求是**产品宣传片（真实页面截图 / Ink Press 模板）、单镜头动效或独立音频处理**，继续按以下流程执行本技能。
 
 **仅处理已有视频或镜头的音效**：直接读 `references/sound-design.md` 与
 `references/sfx-sourcing.md`，进入声音选材、分析或对齐步骤，无需重新选择整片创作模式。

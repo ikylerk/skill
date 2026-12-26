@@ -1,0 +1,15 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS metadata
+.DS_Store
+
+# Personal voiceprint reference audio & local voice configs (never commit private recordings)
+assets/*.wav
+assets/*.mp3
+assets/*.m4a
+assets/voice_profile.json
+assets/kyle_silky_ref.json
+assets/voice_local.json

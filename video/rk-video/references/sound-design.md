@@ -27,9 +27,10 @@ Freesound 路线负责 SFX。BGM 保留用户指定音乐或 `assets/audio/bgm/`
 - 音量按素材实测给。模板中 0.34 的 BGM、0.2–0.6 的 SFX 只是历史参考，
   `volume` 是乘法系数，不是目标响度。多轨叠加后检查削波和人声/SFX 是否被掩盖。
 - 用 `interpolate` 做首尾淡入淡出；有配音时在说话段压低音乐。
-- BGM `<Audio>` 单独受 `bgm` inputProp（默认 true）控制；配 BGM 的片子从同一
+- BGM `<Audio>` 单独受 `bgm` inputProp（默认 true）控制；配 BGM 的短片（15–60s 产品宣传片）从同一
   时间线交付带 BGM / 无 BGM（保留 SFX）两版。跨平台无 BGM 渲染使用
   `--props=props-nobgm.json`，文件内容 `{"bgm":false}`。
+  *(长片/多分钟实拍口播片请使用兄弟技能 `cinema-broll-longform` 的单次静音 H.264 渲染 + 双 PCM16 WAV 两遍 EBU R128 `-16.4 LUFS` + 无损合流方案，避免 2× 渲染耗时并保证两版视频流 MD5 完全一致。)*
 
 ## 3. 音色与选材
 
@@ -154,6 +155,7 @@ const PEAK_F: Record<string, number> = { 'impact-deep-whoosh.mp3': 2 /* 逐文�
 const sfxFrom = (targetPeakF: number, src: string) =>
   Math.max(0, Math.round(targetPeakF - (PEAK_F[src] ?? 0) - OUTPUT_AUDIO_OFFSET_F));
 // 表内写法：{ from: sfxFrom(SHOTS.outro.from + 35, 'impact-deep-whoosh.mp3'), src: …, volume: 0.55 }
+// （兄弟技能 cinema-broll-longform/resources/CinemaEngine.tsx 的 sfxFrom(targetPeakFrame, peakOffsetFrames, outputAudioOffsetFrames) 遵循同一双偏移公式。）
 ```
 
 两个边界注意：
